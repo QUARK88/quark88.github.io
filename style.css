@@ -529,17 +529,16 @@ button:hover::before {
     align-items: start;
     justify-content: space-between;
     width: 992px;
-    gap: 16px;
+    gap: 8px;
 }
 
 .project {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    grid-template-rows: 48px 1fr;
     width: 320px;
-    height: 160px;
-    gap: 4px;
+    height: 112px;
+    gap: 8px;
     cursor: pointer;
     box-sizing: border-box;
     --c: var(--button);
@@ -557,8 +556,8 @@ button:hover::before {
 }
 
 .project__image {
-    width: 64px;
-    height: 64px;
+    width: 48px;
+    height: 48px;
     background-position: center;
     background-repeat: no-repeat;
     background-size: contain;
@@ -600,7 +599,34 @@ button:hover::before {
     background-image: url(./assets/images/projects/vic3gen.png);
 }
 
+#project10 .project__image {
+    background-image: url(./assets/images/projects/creeder.png);
+}
+
+#project11 .project__image {
+    background-image: url(./assets/images/projects/cyol.svg);
+}
+
+#project12 .project__image {
+    background-image: url(./assets/images/projects/can2025.png);
+}
+
+#project13 .project__image {
+    background-image: url(./assets/images/projects/darksynth.png);
+}
+
+#project14 .project__image {
+    background-image: url(./assets/images/projects/civ6victory.png);
+}
+
+#project15 .project__image {
+    background-image: url(./assets/images/projects/read.png);
+}
+
 .project__name {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     font-family: cocogoose;
     font-size: 24px;
     color: var(--white);
@@ -611,6 +637,7 @@ button:hover::before {
     display: flex;
     align-items: center;
     justify-content: center;
+    grid-column: span 2;
     font-family: rajdhani;
     font-size: 14px;
     color: var(--white);
